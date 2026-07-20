@@ -1,0 +1,18 @@
+# Local dependencies and generated build output
+node_modules
+.next
+out
+build
+
+# Local working files and repository metadata
+work
+outputs
+.git
+.vercel
+
+# Local secrets, logs, and operating-system files
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
